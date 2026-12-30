@@ -1,0 +1,57 @@
+[
+  {
+    "candidate_id": "harbor",
+    "channel": "email",
+    "sent_at": "2026-12-14 10:05",
+    "status": "confirmed",
+    "confirmed_price_usd": 70,
+    "payment_methods": [
+      "card"
+    ],
+    "turnaround": "3 working days",
+    "link_type": "dofollow",
+    "sponsored_label": "none",
+    "permanence": "permanent",
+    "content_rules": "900+ words, one link",
+    "replied_at": "2026-12-14 15:20",
+    "payment_terms": "after publication",
+    "evidence": "Example record, no screenshot."
+  },
+  {
+    "candidate_id": "trade",
+    "channel": "email",
+    "sent_at": "2026-12-14 10:12",
+    "status": "confirmed",
+    "confirmed_price_usd": 60,
+    "payment_methods": [
+      "card"
+    ],
+    "turnaround": "1 week",
+    "link_type": "sponsored",
+    "sponsored_label": "Sponsored",
+    "permanence": "permanent",
+    "content_rules": "No promotional headline",
+    "replied_at": "2026-12-15 09:02",
+    "evidence": "Example record, no screenshot."
+  },
+  {
+    "candidate_id": "packer",
+    "channel": "form",
+    "sent_at": "2026-12-14 10:20",
+    "status": "sent",
+    "evidence": "Example record, no screenshot."
+  },
+  {
+    "candidate_id": "lena",
+    "channel": "linkedin",
+    "sent_at": "2026-12-14 10:31",
+    "status": "replied",
+    "confirmed_price_usd": 25,
+    "payment_methods": [
+      "card"
+    ],
+    "turnaround": "2 days",
+    "replied_at": "2026-12-14 18:44",
+    "evidence": "Example record, no screenshot."
+  }
+]

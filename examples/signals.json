@@ -1,0 +1,71 @@
+{
+  "harbor": {
+    "last_post": "2026-12-11",
+    "write_for_us_url": "https://harbornotes.example/write-for-us",
+    "offtopic_hits": [],
+    "outbound_ratio": 0.18,
+    "language": "en",
+    "errors": []
+  },
+  "trade": {
+    "last_post": "2026-12-09",
+    "write_for_us_url": "https://tradedesk.example/contribute",
+    "offtopic_hits": [],
+    "outbound_ratio": 0.24,
+    "language": "en",
+    "errors": []
+  },
+  "packer": {
+    "last_post": "2026-11-28",
+    "write_for_us_url": null,
+    "offtopic_hits": [],
+    "outbound_ratio": 0.2,
+    "language": "fr",
+    "errors": []
+  },
+  "route": {
+    "last_post": "2026-12-01",
+    "write_for_us_url": null,
+    "offtopic_hits": [],
+    "outbound_ratio": 0.35,
+    "language": "en",
+    "errors": []
+  },
+  "depot": {
+    "last_post": "2026-02-10",
+    "write_for_us_url": null,
+    "offtopic_hits": [],
+    "outbound_ratio": 0.3,
+    "language": "en",
+    "errors": []
+  },
+  "wire": {
+    "last_post": "2026-12-12",
+    "write_for_us_url": null,
+    "offtopic_hits": [],
+    "outbound_ratio": 0.22,
+    "language": "en",
+    "errors": []
+  },
+  "any": {
+    "last_post": "2026-12-14",
+    "write_for_us_url": "https://postanything.example/write-for-us",
+    "offtopic_hits": [
+      "casino",
+      "cbd",
+      "betting",
+      "payday loan"
+    ],
+    "outbound_ratio": 0.81,
+    "language": "en",
+    "errors": []
+  },
+  "shelf": {
+    "last_post": "2026-12-05",
+    "write_for_us_url": null,
+    "offtopic_hits": [],
+    "outbound_ratio": 0.27,
+    "language": "en",
+    "errors": []
+  }
+}

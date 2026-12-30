@@ -1,0 +1,28 @@
+# Server layout: {app/ (repo), data/ (scored.json, outreach.json), .env (SCOUT_TOKEN)}
+services:
+  scout:
+    build:
+      context: ./app
+      dockerfile: deploy/Dockerfile
+    image: scout:latest
+    container_name: scout
+    env_file: .env
+    environment:
+      SCOUT_DATA: /app/data
+    volumes:
+      - ./data:/app/data:ro
+    read_only: true
+    tmpfs:
+      - /tmp
+    mem_limit: 256m
+    cpus: 0.5
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    restart: unless-stopped
+    networks:
+      - web
+networks:
+  web:
+    external: true

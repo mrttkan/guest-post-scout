@@ -1,0 +1,10 @@
+id,name,url,channel,language,audience_side,monthly_visits,traffic_source,traffic_checked,traffic_trend,price_usd,payment_methods,link_type,permanence,contact,notes,linkedin_connections,reject_reason
+harbor,Harbor Notes,https://harbornotes.example,site,en,origin,48000,Example estimate,2026-12-14,up,70,card,dofollow,permanent,editor@harbornotes.example,Weekly logistics blog,,
+trade,Trade Desk Weekly,https://tradedesk.example,site,en,destination,21000,Example estimate,2026-12-14,flat,60,card;crypto,sponsored,permanent,hello@tradedesk.example,Newsletter plus blog,,
+packer,Le Colis Pro,https://lecolispro.example,site,fr,destination,9000,Example estimate,2026-12-14,flat,45,card,nofollow,12m,contact@lecolispro.example,French-language trade site,,
+lena,Lena Example,https://social.example/lena,linkedin,en,origin,,,,unknown,25,card,nofollow,permanent,direct message,Writes about warehousing,1400,
+route,Route & Rate,https://routeandrate.example,site,en,origin,15000,Example estimate,2026-12-14,down,80,card,dofollow,permanent,ads@routeandrate.example,Traffic is falling,,
+depot,Old Depot Blog,https://olddepot.example,site,en,origin,3000,Example estimate,2026-12-14,flat,,,unknown,unknown,form,No posts for months,,
+wire,Freight Wire,https://freightwire.example,site,en,origin,60000,Example estimate,2026-12-14,up,90,bank transfer,dofollow,permanent,sales@freightwire.example,Bank transfer only,,
+any,Post Anything Hub,https://postanything.example,site,en,origin,120000,Example estimate,2026-12-14,flat,20,card,dofollow,permanent,sell@postanything.example,Accepts every topic,,
+shelf,Shelf & Ship,https://shelfandship.example,site,en,destination,18000,Example estimate,2026-12-14,flat,55,card,dofollow,12m,team@shelfandship.example,"Good fit, wrong seller",,Only sold through a broker

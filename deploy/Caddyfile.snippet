@@ -1,0 +1,18 @@
+# --- scout (Guest Post Scout read-only report)
+# Report page is served at /; legacy /r links redirect to / while retaining their fragment.
+# Append to your Caddyfile, then:
+#   caddy reload --config /etc/caddy/Caddyfile
+# The access token travels only in the URL fragment (#token) and the Authorization header,
+# so it never appears in these access logs. Rate limiting is done in the app.
+scout.example.com {
+	encode zstd gzip
+	header {
+		X-Robots-Tag "noindex, nofollow"
+		Referrer-Policy "no-referrer"
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		X-Frame-Options "DENY"
+		-Server
+	}
+	reverse_proxy scout:8000
+}

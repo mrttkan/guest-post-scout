@@ -1,0 +1,56 @@
+{
+  "harbor": {
+    "topic_fit": 5,
+    "topic_reason": "Covers shipping every week",
+    "spam_suspicion": 0,
+    "spam_reason": "Named editors, own content"
+  },
+  "trade": {
+    "topic_fit": 4,
+    "topic_reason": "Readers run import businesses",
+    "spam_suspicion": 1,
+    "spam_reason": "A few sponsored posts, labelled"
+  },
+  "packer": {
+    "topic_fit": 4,
+    "topic_reason": "Packaging and parcel trade",
+    "spam_suspicion": 1,
+    "spam_reason": "Small but consistent"
+  },
+  "lena": {
+    "topic_fit": 4,
+    "topic_reason": "Warehouse practitioner",
+    "spam_suspicion": 0,
+    "spam_reason": "Real activity"
+  },
+  "route": {
+    "topic_fit": 3,
+    "topic_reason": "Mostly road freight",
+    "spam_suspicion": 2,
+    "spam_reason": "Many outbound links"
+  },
+  "depot": {
+    "topic_fit": 3,
+    "topic_reason": "Older logistics posts",
+    "spam_suspicion": 1,
+    "spam_reason": "Inactive, not spammy"
+  },
+  "wire": {
+    "topic_fit": 5,
+    "topic_reason": "Industry news",
+    "spam_suspicion": 1,
+    "spam_reason": "Clear ad policy"
+  },
+  "any": {
+    "topic_fit": 1,
+    "topic_reason": "No clear topic",
+    "spam_suspicion": 5,
+    "spam_reason": "Sells casino and loan posts"
+  },
+  "shelf": {
+    "topic_fit": 4,
+    "topic_reason": "Retail logistics",
+    "spam_suspicion": 1,
+    "spam_reason": "Sold through a third party"
+  }
+}
